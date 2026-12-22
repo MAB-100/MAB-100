@@ -6,7 +6,7 @@ AI Engineer at [CureMD](https://www.curemd.com). I build production LLM systems 
 
 ## Highlights
 
-- Shipped two company-wide RAG products with 475k+ emails indexed, serving 12 teams
+- Shipped two company-wide RAG products with 600k+ emails indexed, serving 12 teams
 - Gate every deploy with an LLM evaluation harness (YAML benchmark suites, LLM-as-judge grading) and a 1,400+ test pytest suite
 - Run full-pipeline observability with Langfuse: per-stage traces, token and cost accounting, and sampled quality scores on production traffic
 - Build multi-agent automation with LangGraph
@@ -16,7 +16,7 @@ AI Engineer at [CureMD](https://www.curemd.com). I build production LLM systems 
 
 Built at CureMD. The code is proprietary and not public.
 
-**Client Communications Intelligence platform.** RAG over 214k+ client emails from 871 healthcare practices. The pipeline: Outlook (Microsoft Graph) → MongoDB + Milvus (HNSW), then an LLM query planner routing across 4 retrieval modes, reranking, LLM relevance filtering and citation-grounded answers. It's served as an OpenAI-compatible streaming API (FastAPI, SSE). An adaptive retry orchestrator recovers failed retrievals across 7 pipeline stages.
+**Client Communications Intelligence platform.** RAG over ~375k client emails from 871 healthcare practices. The pipeline: Outlook (Microsoft Graph) → MongoDB + Milvus (HNSW), then an LLM query planner routing across 4 retrieval modes, reranking, LLM relevance filtering and citation-grounded answers. It's served as an OpenAI-compatible streaming API (FastAPI, SSE). An adaptive retry orchestrator recovers failed retrievals across 7 pipeline stages.
 
 **Personal Email Assistant.** A self-service RAG assistant that employees connect to their own mailbox (260k+ emails ingested). Onboarding happens entirely in the chat: MSAL device-flow sign-in, an auto-triggered first ingestion and token refresh. Ingestion is fault-tolerant, with checkpoint/resume, MongoDB–Milvus consistency audits and incremental syncs every 10 minutes.
 
